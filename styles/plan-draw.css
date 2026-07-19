@@ -1,0 +1,9 @@
+/* Plan Draw — tint the intent tools so the color coding is obvious in the toolbar. */
+#scene-controls [data-tool="move"] i,
+#controls [data-tool="move"] i { color: #35c759; }
+
+#scene-controls [data-tool="attack"] i,
+#controls [data-tool="attack"] i { color: #ff3b30; }
+
+#scene-controls [data-tool="hold"] i,
+#controls [data-tool="hold"] i { color: #0a84ff; }

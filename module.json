@@ -1,0 +1,23 @@
+{
+  "id": "plan-draw",
+  "title": "Plan Draw — Tactical Gestures",
+  "description": "Quick, ephemeral tactical gestures. Any player can left-drag on the map to draw a Move (green), Attack (red), or Hold (blue) gesture that everyone sees for a few seconds, then fades and self-destroys. Nothing is saved — it's purely a way to point and call out intent, like plan drawing in Total War.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    { "name": "cjennison" }
+  ],
+  "esmodules": [
+    "scripts/plan-draw.js"
+  ],
+  "styles": [
+    "styles/plan-draw.css"
+  ],
+  "socket": true,
+  "url": "https://github.com/cjennison/plan-draw",
+  "manifest": "https://raw.githubusercontent.com/cjennison/plan-draw/main/module.json",
+  "download": "https://github.com/cjennison/plan-draw/archive/refs/heads/main.zip"
+}
