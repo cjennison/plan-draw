@@ -4,6 +4,8 @@ Quick, **ephemeral** tactical gestures for Foundry VTT — like the plan-drawing
 *Total War*. Any player can sketch a quick command on the map that everyone sees for
 a few seconds and then disappears. Nothing is saved.
 
+![Plan Draw in action — green move, red attack, blue hold gestures on the map](docs/plan-draw-demo.png)
+
 ## What it does
 
 - Select the **Plan Draw** control category (pen-nib icon) in the left toolbar.
