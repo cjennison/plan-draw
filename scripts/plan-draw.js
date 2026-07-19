@@ -283,6 +283,9 @@ Hooks.on("getSceneControlButtons", (controls) => {
     visible: true,
     order: 100,
     activeTool: "move",
+    onChange: (event, active) => {
+      if (active) canvas[MID]?.activate();
+    },
     tools: {
       move: {
         name: "move",
